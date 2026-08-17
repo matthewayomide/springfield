@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Website - Registration</title>
+    <style>
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        nav ul li {
+            display: inline;
+            margin-right: 20px;
+        }
+        nav ul li a {
+            text-decoration: none;
+            color: #003366;
+            font-weight: bold;
+        }
+        nav ul li a:hover {
+            text-decoration: underline;
+        }
+        form {
+            max-width: 700px;
+            margin: 20px 0;
+        }
+        fieldset {
+            margin-bottom: 20px;
+            padding: 15px;
+            border: 1px solid #999;
+        }
+        legend {
+            font-weight: bold;
+            padding: 0 10px;
+        }
+        label {
+            display: inline-block;
+            width: 160px;
+            margin-top: 8px;
+            vertical-align: top;
+        }
+        input, select, textarea {
+            padding: 5px;
+            margin-top: 8px;
+            width: 250px;
+        }
+        textarea {
+            width: 300px;
+            height: 80px;
+        }
+        .radio-group, .checkbox-group {
+            display: inline-block;
+            margin-top: 8px;
+        }
+        .radio-group label, .checkbox-group label {
+            display: inline;
+            width: auto;
+            margin-right: 15px;
+        }
+        .radio-group input, .checkbox-group input {
+            width: auto;
+            margin-right: 3px;
+        }
+        .form-actions input {
+            width: auto;
+            padding: 8px 20px;
+            margin-right: 10px;
+            background-color: #003366;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        .form-actions input[type="reset"] {
+            background-color: #666;
+        }
+        .form-actions input:hover {
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Springfield University</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="academics.html">Academics</a></li>
+                <li><a href="admissions.html">Admissions</a></li>
+                <li><a href="campus.html">Campus Life</a></li>
+                <li><a href="registration.html">Registration</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <hr>
+    </header>
+
+    <main>
+        <section>
+            <h2>Student Registration</h2>
+            <p>Complete the form below to register for courses at Springfield University. All fields marked with <strong>*</strong> are required.</p>
+            <img src="https://picsum.photos/seed/registration/800/200" alt="Students in classroom" width="800" height="200">
+        </section>
+
+        <section>
+            <form action="#" method="post">
+
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <label for="firstName">First Name *</label>
+                    <input type="text" id="firstName" name="firstName" required>
+
+                    <label for="lastName">Last Name *</label>
+                    <input type="text" id="lastName" name="lastName" required>
+
+                    <label for="dob">Date of Birth *</label>
+                    <input type="date" id="dob" name="dob" required>
+
+                    <label>Gender *</label>
+                    <span class="radio-group">
+                        <label><input type="radio" name="gender" value="male" required> Male</label>
+                        <label><input type="radio" name="gender" value="female"> Female</label>
+                        <label><input type="radio" name="gender" value="other"> Other</label>
+                        <label><input type="radio" name="gender" value="prefer-not"> Prefer not to say</label>
+                    </span>
+
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567">
+
+                    <label for="address">Mailing Address</label>
+                    <textarea id="address" name="address" rows="3" placeholder="Street, City, State, ZIP"></textarea>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Academic Information</legend>
+
+                    <label for="studentType">Student Type *</label>
+                    <select id="studentType" name="studentType" required>
+                        <option value="">-- Select --</option>
+                        <option value="freshman">Freshman</option>
+                        <option value="sophomore">Sophomore</option>
+                        <option value="junior">Junior</option>
+                        <option value="senior">Senior</option>
+                        <option value="graduate">Graduate</option>
+                        <option value="transfer">Transfer</option>
+                        <option value="international">International</option>
+                    </select>
+
+                    <label for="major">Major *</label>
+                    <select id="major" name="major" required>
+                        <option value="">-- Select --</option>
+                        <option value="biology">Biology</option>
+                        <option value="business">Business Administration</option>
+                        <option value="computer-science">Computer Science</option>
+                        <option value="engineering">Engineering</option>
+                        <option value="english">English Literature</option>
+                        <option value="history">History</option>
+                        <option value="nursing">Nursing</option>
+                        <option value="psychology">Psychology</option>
+                        <option value="undecided">Undecided</option>
+                    </select>
+
+                    <label for="semester">Semester *</label>
+                    <select id="semester" name="semester" required>
+                        <option value="">-- Select --</option>
+                        <option value="fall-2026">Fall 2026</option>
+                        <option value="spring-2027">Spring 2027</option>
+                        <option value="summer-2027">Summer 2027</option>
+                    </select>
+
+                    <label>Course Load</label>
+                    <span class="radio-group">
+                        <label><input type="radio" name="courseLoad" value="full-time"> Full-Time (12+ credits)</label>
+                        <label><input type="radio" name="courseLoad" value="part-time" checked> Part-Time (less than 12 credits)</label>
+                    </span>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Course Selection</legend>
+                    <p><em>Select the courses you wish to register for.</em></p>
+
+                    <label>Courses</label>
+                    <span class="checkbox-group">
+                        <br>
+                        <label><input type="checkbox" name="courses" value="math101"> MATH 101 - Calculus I</label><br>
+                        <label><input type="checkbox" name="courses" value="eng201"> ENG 201 - Composition II</label><br>
+                        <label><input type="checkbox" name="courses" value="cs150"> CS 150 - Programming Fundamentals</label><br>
+                        <label><input type="checkbox" name="courses" value="hist210"> HIST 210 - World History</label><br>
+                        <label><input type="checkbox" name="courses" value="bio110"> BIO 110 - General Biology</label><br>
+                        <label><input type="checkbox" name="courses" value="psy101"> PSY 101 - Introduction to Psychology</label><br>
+                        <label><input type="checkbox" name="courses" value="bus200"> BUS 200 - Principles of Management</label><br>
+                        <label><input type="checkbox" name="courses" value="art100"> ART 100 - Visual Arts Appreciation</label>
+                    </span>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Additional Information</legend>
+
+                    <label for="comments">Special Accommodations / Notes</label>
+                    <textarea id="comments" name="comments" rows="3" placeholder="Any special requests or accommodations needed..."></textarea>
+
+                    <label for="emergencyContact">Emergency Contact Name</label>
+                    <input type="text" id="emergencyContact" name="emergencyContact">
+
+                    <label for="emergencyPhone">Emergency Contact Phone</label>
+                    <input type="tel" id="emergencyPhone" name="emergencyPhone" placeholder="(555) 123-4567">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Agreement</legend>
+                    <label>
+                        <input type="checkbox" name="agreement" required>
+                        I confirm that the information provided is accurate and I agree to the university's <a href="#">terms and conditions</a>. *
+                    </label>
+                    <br><br>
+                    <label>
+                        <input type="checkbox" name="newsletter">
+                        I would like to receive university newsletters and updates.
+                    </label>
+                </fieldset>
+
+                <div class="form-actions">
+                    <input type="submit" value="Register">
+                    <input type="reset" value="Clear Form">
+                </div>
+
+            </form>
+        </section>
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>
+            <small>
+                Springfield University &bull; 123 College Avenue &bull; Springfield, ST 12345 &bull;
+                <a href="mailto:info@springfield.edu">info@springfield.edu</a> &bull;
+                <a href="#top">Back to top</a>
+            </small>
+        </p>
+    </footer>
+
+</body>
+</html>
